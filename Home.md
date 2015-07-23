@@ -18,7 +18,7 @@
 
 # data components
 * tree
-* character
+* character/trait data
 * occurrence data
 * environmental data
 
