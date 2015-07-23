@@ -6,6 +6,7 @@
 * grails 2.3.7
 * groovy
 * postgres
+* phylojive
 * knockoutjs 3.0.0
 * jquery 1.11.1
 * leafletjs 0.7.3
