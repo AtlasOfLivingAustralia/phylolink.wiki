@@ -8,8 +8,12 @@
 * postgres
 * knockoutjs 3.0.0
 * jquery 1.11.1
-* knockout-sortable 0.9.2
 * leafletjs 0.7.3
+* knockout-sortable 0.9.2
+
+# Main Features
+* linking and visualising data
+* metrics calculation and visualising
 
 # data components
 * tree
