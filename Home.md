@@ -1,5 +1,4 @@
 # Architecture
-
 ![](https://raw.githubusercontent.com/AtlasOfLivingAustralia/phylolink/master/documentation/phylolink%20architecture.png)
 
 # Technologies
@@ -11,3 +10,12 @@
 * jquery 1.11.1
 * knockout-sortable 0.9.2
 * leafletjs 0.7.3
+
+# data components
+* tree
+* character
+* occurrence data
+* environmental data
+
+## input trees
+![](https://raw.githubusercontent.com/AtlasOfLivingAustralia/phylolink/master/documentation/storing%20tree.png)
